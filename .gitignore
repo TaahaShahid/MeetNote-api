@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Models and cache
+pretrained_models/
+models/*.gguf
+*.pt
+*.pth
+*.ckpt
+.cache/
+
+# Temporary files
+temp_*
+*.tmp
+*.log
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+
+# Documentation
+*.md
+*_old.py
+Thumbs.db
+
+# Audio files (optional - remove if you want to track test files)
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+
+**/.venv/
+
+**/sessions/**
+
+service_account.json

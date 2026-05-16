@@ -1,0 +1,19 @@
+services:
+  backend:
+    build: .
+    container_name: speechbrain-backend
+    network_mode: "host"
+    ports:
+      - "8001:8001"
+    env_file:
+      - .env
+    # The container will run on host networking, so it will directly bind to host's port 8001
+    restart: unless-stopped
+    # UNCOMMENT THE DEPLOY BLOCK BELOW WHEN RUNNING ON AWS / NVIDIA GPU
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: all
+    #           capabilities: [gpu]

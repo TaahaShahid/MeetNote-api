@@ -1,0 +1,24 @@
+name: speechbrain-api
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch>=2.0.0
+  - torchaudio>=2.0.0
+  - "numpy<2.0"
+  - scipy>=1.10.0
+  - fastapi=0.104.1
+  - uvicorn=0.24.0
+  - python-multipart=0.0.6
+  - requests
+  - ffmpeg
+  - pip:
+    - speechbrain==1.0.3
+    - transformers==4.35.0
+    - soundfile>=0.12.1
+    - librosa>=0.10.0
+    - yake==0.4.8
+
